@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galerie de photos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="image">Hover over an image below to display here.</div>
+
+  <img class="preview" src="https://picsum.photos/id/10/800/600"
+       alt="Paysage naturel"
+       onmouseover="upDate(this)" onmouseout="unDo()">
+
+  <img class="preview" src="https://picsum.photos/id/20/800/600"
+       alt="Bureau avec des cahiers"
+       onmouseover="upDate(this)" onmouseout="unDo()">
+
+  <img class="preview" src="https://picsum.photos/id/29/800/600"
+       alt="Montagnes"
+       onmouseover="upDate(this)" onmouseout="unDo()">
+
+  <script src="script.js"></script>
+</body>
+</html>
