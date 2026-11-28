@@ -3,26 +3,47 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Galerie de photos</title>
+  <title>Galerie de photos accessible</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body onload="ajouterTabindex()">
 
-  <div id="image">Hover over an image below to display here.</div>
+  <main>
+    <h1>Galerie de photos</h1>
 
-  <img class="preview" src="https://picsum.photos/id/10/800/600"
-       alt="Paysage naturel"
-       onmouseover="upDate(this)" onmouseout="unDo()">
+    <div id="image" aria-live="polite">Survolez une image ou sélectionnez-la au clavier.</div>
 
-  <img class="preview" src="https://picsum.photos/id/20/800/600"
-       alt="Bureau avec des cahiers"
-       onmouseover="upDate(this)" onmouseout="unDo()">
+    <img class="preview" src="https://picsum.photos/id/10/800/600"
+         alt="Paysage naturel avec une forêt"
+         onmouseover="upDate(this)" onmouseleave="unDo()"
+         onfocus="upDate(this)" onblur="unDo()">
 
-  <img class="preview" src="https://picsum.photos/id/29/800/600"
-       alt="Montagnes"
-       onmouseover="upDate(this)" onmouseout="unDo()">
+    <img class="preview" src="https://picsum.photos/id/20/800/600"
+         alt="Bureau avec des cahiers"
+         onmouseover="upDate(this)" onmouseleave="unDo()"
+         onfocus="upDate(this)" onblur="unDo()">
+
+    <img class="preview" src="https://picsum.photos/id/29/800/600"
+         alt="Montagnes"
+         onmouseover="upDate(this)" onmouseleave="unDo()"
+         onfocus="upDate(this)" onblur="unDo()">
+
+    <img class="preview" src="https://picsum.photos/id/1015/800/600"
+         alt="Rivière entre des montagnes"
+         onmouseover="upDate(this)" onmouseleave="unDo()"
+         onfocus="upDate(this)" onblur="unDo()">
+
+    <img class="preview" src="https://picsum.photos/id/1025/800/600"
+         alt="Chien carlin enveloppé dans une couverture"
+         onmouseover="upDate(this)" onmouseleave="unDo()"
+         onfocus="upDate(this)" onblur="unDo()">
+
+    <img class="preview" src="https://picsum.photos/id/237/800/600"
+         alt="Chiot noir"
+         onmouseover="upDate(this)" onmouseleave="unDo()"
+         onfocus="upDate(this)" onblur="unDo()">
+  </main>
 
   <script src="script.js"></script>
-  <!-- mise à jour -->
 </body>
 </html>
